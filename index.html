@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AlgoVision Pro++ Ultra</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+<header>
+    <h1>AlgoVision Pro++ Ultra</h1>
+    <button id="themeToggle">Toggle Theme</button>
+</header>
+
+<section class="controls">
+    <button id="generateBtn">Generate Array</button>
+
+    <select id="algorithmSelect">
+        <option value="bubble">Bubble Sort</option>
+        <option value="selection">Selection Sort</option>
+        <option value="insertion">Insertion Sort</option>
+        <option value="merge">Merge Sort</option>
+        <option value="quick">Quick Sort</option>
+    </select>
+
+    <input type="range" id="speedSlider" min="1" max="100" value="50">
+
+    <button id="startBtn">Start</button>
+    <button id="pauseBtn">Pause</button>
+</section>
+
+<div id="arrayContainer"></div>
+
+<section class="stats">
+    <div>Comparisons: <span id="comparisons">0</span></div>
+    <div>Swaps: <span id="swaps">0</span></div>
+    <div>Steps: <span id="steps">0</span></div>
+</section>
+
+<section class="complexity">
+    <h3>Time Complexity</h3>
+    <p id="complexityText">Select algorithm</p>
+</section>
+
+<section class="chart-section">
+    <canvas id="performanceChart"></canvas>
+</section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
